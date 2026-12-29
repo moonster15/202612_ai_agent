@@ -1,0 +1,21 @@
+# 인증정보 (config 폴더만 포함하고 안의 파일은 모두 제외)
+ai_agent/config/*
+!ai_agent/config/.gitkeep
+.env
+.env.*
+!.env.example
+
+# 개인 업무 자료 (내용은 제외하고 폴더 구조와 skill 규칙 문서만 포함)
+ai_agent/workspace/*
+!ai_agent/workspace/*/
+ai_agent/workspace/*/*
+!ai_agent/workspace/*/.gitkeep
+!ai_agent/workspace/01_Daily_Briefing/skill/
+
+# 개인 설정, 설치·빌드 파일
+.claude/settings.local.json
+node_modules/
+dist/
+*.log
+.DS_Store
+Thumbs.db
