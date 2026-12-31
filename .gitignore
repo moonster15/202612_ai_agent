@@ -10,6 +10,9 @@ ai_agent/workspace/*
 !ai_agent/workspace/*/
 ai_agent/workspace/*/*
 !ai_agent/workspace/*/.gitkeep
+!ai_agent/workspace/04_Trend/*/
+ai_agent/workspace/04_Trend/*/*
+!ai_agent/workspace/04_Trend/*/.gitkeep
 !ai_agent/workspace/01_Daily_Briefing/skill/
 
 # 개인 설정, 설치·빌드 파일
